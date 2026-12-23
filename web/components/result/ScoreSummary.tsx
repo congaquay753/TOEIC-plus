@@ -36,7 +36,7 @@ export function ScoreSummary({ score, demo }: { score: ScoreResult; demo?: boole
         </div>
         <p className="text-xs text-muted">
           Điểm quy đổi là ước lượng tuyến tính (số câu đúng / tổng số câu × 495 cho mỗi kỹ năng), không phải bảng quy đổi chính thức.
-          {demo && " Đề demo chỉ có 18 câu nên điểm chỉ mang tính minh họa."}
+          {demo && ` Đề demo chỉ có ${score.total} câu nên điểm chỉ mang tính minh họa.`}
         </p>
       </div>
     </Card>

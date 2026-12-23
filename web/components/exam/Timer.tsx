@@ -12,13 +12,17 @@ export function Timer({ deadline, onExpire }: { deadline: number; onExpire: () =
   const firedRef = useRef(false);
 
   useEffect(() => {
-    const id = window.setInterval(() => {
-      const ms = msUntil(deadline);
-      setRemaining(ms);
+    const fireIfExpired = (ms: number) => {
       if (ms === 0 && !firedRef.current) {
         firedRef.current = true;
         onExpire();
       }
+    };
+    fireIfExpired(msUntil(deadline));
+    const id = window.setInterval(() => {
+      const ms = msUntil(deadline);
+      setRemaining(ms);
+      fireIfExpired(ms);
     }, 1000);
     return () => window.clearInterval(id);
   }, [deadline, onExpire]);

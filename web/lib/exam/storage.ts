@@ -53,6 +53,8 @@ export function loadExam(testId: string): ExamState | null {
   if (!isRecord(data) || data.testId !== testId) return null;
   if (!isRecord(data.answers) || !Array.isArray(data.flagged)) return null;
   if (typeof data.startedAt !== "number" || typeof data.groupIndex !== "number") return null;
+  if (typeof data.durationSec !== "number" || typeof data.groupCount !== "number") return null;
+  if (data.status !== "in_progress" && data.status !== "submitted") return null;
   return data as unknown as ExamState;
 }
 

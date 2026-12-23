@@ -40,6 +40,13 @@ describe("exam storage", () => {
     expect(loadExam("fx")).toBeNull();
   });
 
+  it("returns null when durationSec is missing", () => {
+    const rest: Partial<typeof state> = { ...state };
+    delete rest.durationSec;
+    localStorage.setItem("exam:fx", JSON.stringify({ version: 1, data: rest }));
+    expect(loadExam("fx")).toBeNull();
+  });
+
   it("clears an exam", () => {
     saveExam(state);
     clearExam("fx");

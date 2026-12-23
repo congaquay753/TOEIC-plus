@@ -35,11 +35,14 @@ export function ExamPlayer({ test }: { test: Test }) {
     window.scrollTo({ top: 0 });
   }, [state.groupIndex]);
 
+  const submittedRef = useRef(false);
   const submit = useCallback(() => {
+    if (submittedRef.current) return;
+    submittedRef.current = true;
     saveResult({ testId: test.id, answers: stateRef.current.answers, submittedAt: Date.now() });
     clearExam(test.id);
     dispatch({ type: "SUBMIT" });
-    router.push(`/de-thi/${test.id}/ket-qua`);
+    router.replace(`/de-thi/${test.id}/ket-qua`);
   }, [router, test.id]);
 
   const jump = (index: number) => dispatch({ type: "GO_TO_GROUP", index });
