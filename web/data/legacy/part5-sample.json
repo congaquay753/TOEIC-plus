@@ -1,0 +1,114 @@
+[
+  {
+    "id": "p5-001",
+    "part": 5,
+    "grammar_tag": "vocabulary_verb",
+    "question": "The marketing team will ______ the new campaign launch until next Monday.",
+    "options": {
+      "A": "postpone",
+      "B": "withdraw",
+      "C": "consume",
+      "D": "depart"
+    },
+    "correct_option": "A",
+    "explanation": "Postpone có nghĩa là hoãn lại, phù hợp ngữ cảnh dời lịch ra mắt chiến dịch."
+  },
+  {
+    "id": "p5-002",
+    "part": 5,
+    "grammar_tag": "part_of_speech_adjective",
+    "question": "Please submit all expense receipts in a ______ format before Friday.",
+    "options": {
+      "A": "standard",
+      "B": "standardize",
+      "C": "standardization",
+      "D": "standardly"
+    },
+    "correct_option": "A",
+    "explanation": "Trước danh từ format cần tính từ: standard."
+  },
+  {
+    "id": "p5-003",
+    "part": 5,
+    "grammar_tag": "preposition",
+    "question": "All visitors must register ______ the front desk upon arrival.",
+    "options": {
+      "A": "at",
+      "B": "into",
+      "C": "onto",
+      "D": "from"
+    },
+    "correct_option": "A",
+    "explanation": "Dùng giới từ at khi chỉ địa điểm/quầy cụ thể như front desk."
+  },
+  {
+    "id": "p5-004",
+    "part": 5,
+    "grammar_tag": "verb_tense",
+    "question": "Since last quarter, online sales ______ by nearly eighteen percent.",
+    "options": {
+      "A": "have grown",
+      "B": "grew",
+      "C": "are growing",
+      "D": "had grow"
+    },
+    "correct_option": "A",
+    "explanation": "Mốc 'Since last quarter' kéo dài tới hiện tại nên dùng hiện tại hoàn thành have grown."
+  },
+  {
+    "id": "p5-005",
+    "part": 5,
+    "grammar_tag": "conjunction",
+    "question": "______ the server upgrade is complete, users may experience brief downtime.",
+    "options": {
+      "A": "Until",
+      "B": "Despite",
+      "C": "Whereas",
+      "D": "Among"
+    },
+    "correct_option": "A",
+    "explanation": "Until nối với mệnh đề chỉ thời điểm hoàn tất nâng cấp."
+  },
+  {
+    "id": "p5-006",
+    "part": 5,
+    "grammar_tag": "pronoun",
+    "question": "Each department head is responsible for reviewing ______ own budget.",
+    "options": {
+      "A": "his or her",
+      "B": "theirs",
+      "C": "them",
+      "D": "whoever"
+    },
+    "correct_option": "A",
+    "explanation": "Chủ ngữ số ít 'Each department head' đi với tính từ sở hữu số ít his or her."
+  },
+  {
+    "id": "p5-007",
+    "part": 5,
+    "grammar_tag": "part_of_speech_adverb",
+    "question": "The regional manager responded ______ to the customer's inquiry.",
+    "options": {
+      "A": "promptly",
+      "B": "prompt",
+      "C": "promptness",
+      "D": "prompting"
+    },
+    "correct_option": "A",
+    "explanation": "Bổ nghĩa cho động từ responded cần trạng từ promptly."
+  },
+  {
+    "id": "p5-008",
+    "part": 5,
+    "grammar_tag": "vocabulary_noun",
+    "question": "An ______ of the contract will be sent to your email address shortly.",
+    "options": {
+      "A": "attachment",
+      "B": "appliance",
+      "C": "altitude",
+      "D": "admission"
+    },
+    "correct_option": "A",
+    "explanation": "Attachment là tệp đính kèm hợp ngữ cảnh email hợp đồng."
+  }
+]
