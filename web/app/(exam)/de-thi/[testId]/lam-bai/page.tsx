@@ -2,12 +2,7 @@ import { notFound } from "next/navigation";
 import { ClientOnly } from "@/components/ClientOnly";
 import { ExamPlayer } from "@/components/exam/ExamPlayer";
 import { UnavailableNotice } from "@/components/exam/UnavailableNotice";
-import { getTest, getTests } from "@/lib/services/testService";
-
-export async function generateStaticParams() {
-  const tests = await getTests();
-  return tests.map((t) => ({ testId: t.id }));
-}
+import { getTest } from "@/lib/services/testService";
 
 export default async function ExamPage({ params }: { params: Promise<{ testId: string }> }) {
   const { testId } = await params;
