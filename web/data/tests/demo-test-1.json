@@ -1,0 +1,197 @@
+{
+  "id": "demo-test-1",
+  "demo": true,
+  "parts": [
+    {
+      "part": 1,
+      "title": "Mô tả tranh",
+      "skill": "listening",
+      "groups": [
+        {
+          "id": "g-p1-1",
+          "media": { "image": "/media/mascot.png", "audio": "/media/sample_audio.mp3" },
+          "questions": [
+            {
+              "id": "p1-1",
+              "options": [
+                { "key": "A", "text": "A tiger is lying on its side." },
+                { "key": "B", "text": "A cat is climbing a tree." },
+                { "key": "C", "text": "An animal is drinking water." },
+                { "key": "D", "text": "A man is painting a wall." }
+              ],
+              "correct": "A",
+              "explanation": "Bức tranh là một chú hổ đang nằm nghiêng, nên chọn A."
+            }
+          ]
+        },
+        {
+          "id": "g-p1-2",
+          "media": { "image": "/media/mascot.png", "audio": "/media/sample_audio.mp3" },
+          "questions": [
+            {
+              "id": "p1-2",
+              "options": [
+                { "key": "A", "text": "The background is blue." },
+                { "key": "B", "text": "Some people are swimming." },
+                { "key": "C", "text": "A dog is running on the grass." },
+                { "key": "D", "text": "The room is dark." }
+              ],
+              "correct": "A",
+              "explanation": "Nền bức tranh màu xanh dương, nên chọn A."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "title": "Hỏi - Đáp",
+      "skill": "listening",
+      "groups": [
+        {
+          "id": "g-p2-1",
+          "media": { "audio": "/media/sample_audio.mp3" },
+          "questions": [
+            {
+              "id": "p2-1",
+              "prompt": "Where will the staff meeting be held?",
+              "options": [
+                { "key": "A", "text": "In conference room B." },
+                { "key": "B", "text": "At three o'clock." },
+                { "key": "C", "text": "Yes, I met him." }
+              ],
+              "correct": "A",
+              "explanation": "Câu hỏi Where hỏi địa điểm, nên chọn A (phòng họp B)."
+            }
+          ]
+        },
+        {
+          "id": "g-p2-2",
+          "media": { "audio": "/media/sample_audio.mp3" },
+          "questions": [
+            {
+              "id": "p2-2",
+              "prompt": "When does the shipment arrive?",
+              "options": [
+                { "key": "A", "text": "By truck." },
+                { "key": "B", "text": "Tomorrow morning." },
+                { "key": "C", "text": "It's very heavy." }
+              ],
+              "correct": "B",
+              "explanation": "Câu hỏi When hỏi thời gian, nên chọn B (sáng mai)."
+            }
+          ]
+        },
+        {
+          "id": "g-p2-3",
+          "media": { "audio": "/media/sample_audio.mp3" },
+          "questions": [
+            {
+              "id": "p2-3",
+              "prompt": "Would you like some coffee?",
+              "options": [
+                { "key": "A", "text": "The coffee shop downstairs." },
+                { "key": "B", "text": "He likes tea." },
+                { "key": "C", "text": "Yes, please. With milk." }
+              ],
+              "correct": "C",
+              "explanation": "Lời mời Would you like... thì đáp lại bằng nhận lời hoặc từ chối, nên chọn C."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 3,
+      "title": "Đoạn hội thoại",
+      "skill": "listening",
+      "groups": [
+        {
+          "id": "g-p3-1",
+          "media": { "audio": "/media/sample_audio.mp3" },
+          "questions": [
+            {
+              "id": "p3-1",
+              "prompt": "Where most likely are the speakers?",
+              "options": [
+                { "key": "A", "text": "At a hotel" },
+                { "key": "B", "text": "At a bank" },
+                { "key": "C", "text": "At a restaurant" },
+                { "key": "D", "text": "At an airport" }
+              ],
+              "correct": "A",
+              "explanation": "Hội thoại về thẻ phòng không mở được cửa, nên bối cảnh là khách sạn."
+            },
+            {
+              "id": "p3-2",
+              "prompt": "What problem does the woman mention?",
+              "options": [
+                { "key": "A", "text": "Her room key does not work." },
+                { "key": "B", "text": "Her flight was canceled." },
+                { "key": "C", "text": "She lost her wallet." },
+                { "key": "D", "text": "The restaurant is closed." }
+              ],
+              "correct": "A",
+              "explanation": "Người phụ nữ nói thẻ phòng của cô không dùng được."
+            },
+            {
+              "id": "p3-3",
+              "prompt": "What will the man probably do next?",
+              "options": [
+                { "key": "A", "text": "Issue a new key card" },
+                { "key": "B", "text": "Call a taxi" },
+                { "key": "C", "text": "Refund her payment" },
+                { "key": "D", "text": "Change her room" }
+              ],
+              "correct": "A",
+              "explanation": "Nhân viên lễ tân sẽ cấp lại thẻ phòng mới."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 5,
+      "title": "Ngữ pháp & Từ vựng",
+      "skill": "reading",
+      "source": "legacy-part5"
+    },
+    {
+      "part": 7,
+      "title": "Đọc hiểu văn bản",
+      "skill": "reading",
+      "groups": [
+        {
+          "id": "g-p7-1",
+          "passage": "To: All staff\nFrom: Facilities Department\nSubject: Parking lot repairs\n\nThe east parking lot will be closed from Monday, March 3, to Friday, March 7, for resurfacing. During this time, employees may park in the west lot or at the City Center garage, where parking will be free for staff who show their ID badge. We apologize for any inconvenience.",
+          "questions": [
+            {
+              "id": "p7-1",
+              "prompt": "Why is the east parking lot closing?",
+              "options": [
+                { "key": "A", "text": "To repair its surface" },
+                { "key": "B", "text": "To hold a company event" },
+                { "key": "C", "text": "Because it is too small" },
+                { "key": "D", "text": "Because of a new building" }
+              ],
+              "correct": "A",
+              "explanation": "Thông báo nói bãi đỗ đóng cửa \"for resurfacing\", tức là để làm lại mặt đường."
+            },
+            {
+              "id": "p7-2",
+              "prompt": "How can employees park for free at the City Center garage?",
+              "options": [
+                { "key": "A", "text": "By showing their ID badge" },
+                { "key": "B", "text": "By arriving before 8 A.M." },
+                { "key": "C", "text": "By registering online" },
+                { "key": "D", "text": "By sharing a car" }
+              ],
+              "correct": "A",
+              "explanation": "\"free for staff who show their ID badge\": đưa thẻ nhân viên là được đỗ miễn phí."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

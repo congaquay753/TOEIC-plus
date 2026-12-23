@@ -1,0 +1,6 @@
+[
+  { "id": "demo-test-1", "title": "Đề demo 1", "collection": "Demo", "durationMinutes": 20, "questionCount": 18, "available": true },
+  { "id": "bo-2025-de-1", "title": "Bộ 2025 – Đề 1", "collection": "Bộ 2025", "durationMinutes": 120, "questionCount": 200, "available": false },
+  { "id": "bo-2025-de-2", "title": "Bộ 2025 – Đề 2", "collection": "Bộ 2025", "durationMinutes": 120, "questionCount": 200, "available": false },
+  { "id": "bo-2024-de-1", "title": "Bộ 2024 – Đề 1", "collection": "Bộ 2024", "durationMinutes": 120, "questionCount": 200, "available": false }
+]
