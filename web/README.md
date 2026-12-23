@@ -1,36 +1,52 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# TOEIC plus (MVP frontend)
 
-## Getting Started
+A TOEIC practice website: test list, an exam with timer, audio and per-Part navigation, automatic scoring and answer review.
+Data comes from local JSON files. There is no backend yet.
 
-First, run the development server:
+## Run it
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+cd web
+npm install
+npm run dev      # http://localhost:3000
+npm test         # unit tests (Vitest)
+npm run build    # production build
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Structure
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+| Folder | Role |
+|---|---|
+| `app/` | Routes (pages and layouts). `(main)` uses the sidebar or tab bar, `(auth)` is the login screen, `(exam)` is full screen. The group names do not appear in the URL. |
+| `components/` | UI. `layout/` is the app shell, `ui/` holds shared primitives, `exam/` the exam screen, `result/` the result page, `tests/` the test list. |
+| `lib/services/testService.ts` | The only data entry point for pages. Today it reads JSON; later it will `fetch` from the API. |
+| `lib/exam/` | Pure logic: reducer (session state), scoring, localStorage, time helpers. Has unit tests. |
+| `types/test.ts` | Data contract: Test → Part → QuestionGroup → Question → Option/Media. The backend must return exactly these shapes. |
+| `data/` | JSON test data. `legacy/part5-sample.json` holds the 8 valid questions extracted from `../sample_test.json`. |
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Adding a new test
 
-## Learn More
+1. Create `data/tests/<id>.json` in the same shape as `demo-test-1.json` (no `number` fields; they are assigned automatically).
+2. Add a summary to `data/tests/index.json` with `"available": true` and the correct `questionCount`.
+3. Register it in `RAW_TESTS` in `lib/services/testService.ts`.
+4. Run `npm test`: a test checks that `questionCount` matches the real number of questions.
 
-To learn more about Next.js, take a look at the following resources:
+## Status
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+**Working:** test list and filter, exam (timer with auto-submit, audio, Part tabs, palette, flags, F5-safe autosave), submit, result page, review, retake, responsive layout.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+**UI only ("Sắp có" badge):** Hôm nay, Học, Luyện tập, Tiến độ, Tài khoản, Đăng nhập (both buttons go to the home page).
 
-## Deploy on Vercel
+**Assumptions:**
+- The reference site has no screenshot of the full-test or result screens; their UI follows the style of the vocabulary screen.
+- The scaled score is a linear approximation, not the official ETS conversion.
+- The Part 1/2/3/7 questions are demo content written for this project; the audio is a placeholder, so option texts are shown.
+- `../sample_test.json` is truncated at question 9; only the 8 valid questions are used.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## Next steps
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+1. **Deploy the frontend to Vercel:** push to GitHub, Import Project on Vercel, set Root Directory = `web`. No environment variables are needed yet.
+2. **Backend (sub-project 2):** Rust + Axum + SQLx + Supabase Postgres. Endpoints `GET /tests` and `GET /tests/:id` return `TestSummary[]` and `Test`. Then change `testService.ts` to `fetch(process.env.NEXT_PUBLIC_API_URL + ...)`.
+   - Axum is a long-running server, which does not fit Vercel's serverless functions. Deploy it to **Railway**, **Fly.io** or **Shuttle** instead.
+3. **Login:** Supabase Auth with Google; Axum verifies Supabase's JWT. Save exam history to the database instead of localStorage.
+4. Move media (mp3, images) to Supabase Storage.
