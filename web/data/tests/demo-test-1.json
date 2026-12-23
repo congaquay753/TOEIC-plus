@@ -31,13 +31,13 @@
             {
               "id": "p1-2",
               "options": [
-                { "key": "A", "text": "The background is blue." },
-                { "key": "B", "text": "Some people are swimming." },
-                { "key": "C", "text": "A dog is running on the grass." },
-                { "key": "D", "text": "The room is dark." }
+                { "key": "A", "text": "Some people are swimming." },
+                { "key": "B", "text": "A dog is running on the grass." },
+                { "key": "C", "text": "The room is dark." },
+                { "key": "D", "text": "The background is blue." }
               ],
-              "correct": "A",
-              "explanation": "Nền bức tranh màu xanh dương, nên chọn A."
+              "correct": "D",
+              "explanation": "Nền bức tranh màu xanh dương, nên chọn D."
             }
           ]
         }
@@ -114,36 +114,36 @@
               "id": "p3-1",
               "prompt": "Where most likely are the speakers?",
               "options": [
-                { "key": "A", "text": "At a hotel" },
-                { "key": "B", "text": "At a bank" },
-                { "key": "C", "text": "At a restaurant" },
+                { "key": "A", "text": "At a bank" },
+                { "key": "B", "text": "At a restaurant" },
+                { "key": "C", "text": "At a hotel" },
                 { "key": "D", "text": "At an airport" }
               ],
-              "correct": "A",
+              "correct": "C",
               "explanation": "Hội thoại về thẻ phòng không mở được cửa, nên bối cảnh là khách sạn."
             },
             {
               "id": "p3-2",
               "prompt": "What problem does the woman mention?",
               "options": [
-                { "key": "A", "text": "Her room key does not work." },
-                { "key": "B", "text": "Her flight was canceled." },
-                { "key": "C", "text": "She lost her wallet." },
-                { "key": "D", "text": "The restaurant is closed." }
+                { "key": "A", "text": "Her flight was canceled." },
+                { "key": "B", "text": "She lost her wallet." },
+                { "key": "C", "text": "The restaurant is closed." },
+                { "key": "D", "text": "Her room key does not work." }
               ],
-              "correct": "A",
+              "correct": "D",
               "explanation": "Người phụ nữ nói thẻ phòng của cô không dùng được."
             },
             {
               "id": "p3-3",
               "prompt": "What will the man probably do next?",
               "options": [
-                { "key": "A", "text": "Issue a new key card" },
-                { "key": "B", "text": "Call a taxi" },
+                { "key": "A", "text": "Call a taxi" },
+                { "key": "B", "text": "Issue a new key card" },
                 { "key": "C", "text": "Refund her payment" },
                 { "key": "D", "text": "Change her room" }
               ],
-              "correct": "A",
+              "correct": "B",
               "explanation": "Nhân viên lễ tân sẽ cấp lại thẻ phòng mới."
             }
           ]
@@ -169,24 +169,24 @@
               "id": "p7-1",
               "prompt": "Why is the east parking lot closing?",
               "options": [
-                { "key": "A", "text": "To repair its surface" },
-                { "key": "B", "text": "To hold a company event" },
+                { "key": "A", "text": "To hold a company event" },
+                { "key": "B", "text": "To repair its surface" },
                 { "key": "C", "text": "Because it is too small" },
                 { "key": "D", "text": "Because of a new building" }
               ],
-              "correct": "A",
+              "correct": "B",
               "explanation": "Thông báo nói bãi đỗ đóng cửa \"for resurfacing\", tức là để làm lại mặt đường."
             },
             {
               "id": "p7-2",
               "prompt": "How can employees park for free at the City Center garage?",
               "options": [
-                { "key": "A", "text": "By showing their ID badge" },
-                { "key": "B", "text": "By arriving before 8 A.M." },
-                { "key": "C", "text": "By registering online" },
+                { "key": "A", "text": "By arriving before 8 A.M." },
+                { "key": "B", "text": "By registering online" },
+                { "key": "C", "text": "By showing their ID badge" },
                 { "key": "D", "text": "By sharing a car" }
               ],
-              "correct": "A",
+              "correct": "C",
               "explanation": "\"free for staff who show their ID badge\": đưa thẻ nhân viên là được đỗ miễn phí."
             }
           ]
