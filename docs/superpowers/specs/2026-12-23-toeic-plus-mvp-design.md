@@ -57,7 +57,7 @@ TOEIC/
     lib/
       services/testService.ts
       services/adapters/legacyPart5.ts
-      exam/useExamSession.ts, examReducer.ts, scoring.ts, storage.ts
+      exam/examReducer.ts, scoring.ts, storage.ts, session.ts, questions.ts, time.ts
     types/test.ts
     data/tests/index.json            danh sách TestSummary
     data/tests/demo-test-1.json
@@ -104,7 +104,7 @@ Hàm chạy trên server, import JSON. Trả về Promise để sau này thay b�
 
 ## 6. Phiên làm bài
 
-Hook `useExamSession(test)` dùng `useReducer`:
+`ExamPlayer` (client, render trong `ClientOnly`) dùng `useReducer(examReducer, test, initExamState)`:
 
 ```ts
 interface ExamState {
