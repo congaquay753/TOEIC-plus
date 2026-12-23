@@ -11,7 +11,7 @@ Website luyện thi TOEIC tên **TOEIC plus** (slogan: "Luyện thi TOEIC 4 kỹ
 **Sub-project 2 (sau):** backend Rust/Axum/SQLx + Supabase PostgreSQL. Backend trả dữ liệu đúng các kiểu trong `types/test.ts`; frontend chỉ thay phần cài đặt của `testService`.
 
 ### Ngoài phạm vi
-Backend, Supabase, đăng nhập thật, chức năng thật của Học/Luyện tập/Tiến độ/Tài khoản, đa ngôn ngữ (không có nút EN), dark mode, deploy.
+Backend, Supabase, đăng nhập thật (để sang sub-project 2, làm cùng phần lưu lịch sử thi; dự kiến Supabase Auth + Google, Axum xác minh JWT), chức năng thật của Học/Luyện tập/Tiến độ/Tài khoản, đa ngôn ngữ (không có nút EN), dark mode, deploy.
 
 ## 2. Tài nguyên có sẵn
 
