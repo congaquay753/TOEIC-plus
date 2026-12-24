@@ -34,7 +34,7 @@ export function OptionList({
                   ? "border-bad bg-bad/10"
                   : isSelected
                     ? "border-brand bg-brand-soft"
-                    : "border-line bg-white hover:border-brand",
+                    : "border-line bg-card hover:border-brand",
             )}
           >
             <span

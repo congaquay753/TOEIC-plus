@@ -24,7 +24,7 @@ export default function LearnPage() {
                 key={m}
                 className={cn(
                   "rounded-xl px-4 py-2 text-sm font-medium",
-                  i === 0 ? "bg-brand-soft text-brand" : "border border-line bg-white text-muted",
+                  i === 0 ? "bg-brand-soft text-brand" : "border border-line bg-card text-muted",
                 )}
               >
                 {m}

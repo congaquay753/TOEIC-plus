@@ -25,7 +25,7 @@ const READING: PartInfo[] = [
 
 function PartCard({ part, title, progress }: PartInfo) {
   return (
-    <div className="flex items-center gap-4 rounded-2xl border border-line bg-white p-3">
+    <div className="flex items-center gap-4 rounded-2xl border border-line bg-card p-3">
       <Image src="/media/mascot.png" alt="" width={80} height={64} className="h-16 w-20 rounded-xl bg-sky-400 object-cover" />
       <div className="flex-1">
         <p className="text-xs font-bold text-accent">PART {part}</p>

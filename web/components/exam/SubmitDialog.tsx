@@ -14,7 +14,7 @@ export function SubmitDialog({
   if (!open) return null;
   return (
     <div className="fixed inset-0 z-50 flex items-center justify-center bg-black/40 p-4" role="dialog" aria-modal="true" aria-labelledby="submit-title">
-      <div className="w-full max-w-sm rounded-2xl bg-white p-6">
+      <div className="w-full max-w-sm rounded-2xl bg-card p-6">
         <h2 id="submit-title" className="text-lg font-bold">
           Nộp bài?
         </h2>

@@ -25,7 +25,7 @@ export function TestList({ tests }: { tests: TestSummary[] }) {
             onClick={() => setActive(f.key)}
             className={cn(
               "shrink-0 rounded-full border px-4 py-2 text-sm font-semibold transition-colors",
-              active === f.key ? "border-brand bg-brand text-white" : "border-line bg-white text-ink hover:border-brand",
+              active === f.key ? "border-brand bg-brand text-white" : "border-line bg-card text-ink hover:border-brand",
             )}
           >
             {f.label} <span className="opacity-70">{f.count}</span>

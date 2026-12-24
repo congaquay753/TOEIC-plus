@@ -13,8 +13,8 @@ const BENEFITS = [
 export default function LoginPage() {
   return (
     <div className="flex min-h-dvh items-center justify-center p-4">
-      <div className="grid w-full max-w-5xl overflow-hidden rounded-3xl border border-line bg-white shadow-xl md:grid-cols-2">
-        <div className="relative hidden min-h-[520px] bg-cyan-200 p-10 md:block">
+      <div className="grid w-full max-w-5xl overflow-hidden rounded-3xl border border-line bg-card shadow-xl md:grid-cols-2">
+        <div className="relative hidden min-h-[520px] bg-brand-soft p-10 md:block">
           <p className="text-xs font-bold uppercase tracking-widest text-brand-dark">Vé khởi hành</p>
           <h1 className="mt-4 text-4xl font-bold leading-tight text-brand-dark">
             Học TOEIC.

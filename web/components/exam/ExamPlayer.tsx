@@ -63,7 +63,7 @@ export function ExamPlayer({ test }: { test: Test }) {
 
   return (
     <div className="min-h-dvh pb-24 lg:pb-8">
-      <header className="sticky top-0 z-20 border-b border-line bg-white">
+      <header className="sticky top-0 z-20 border-b border-line bg-card">
         <div className="mx-auto flex h-16 max-w-6xl items-center gap-3 px-4">
           <Link href="/de-thi" aria-label="Thoát" className="text-muted hover:text-ink">
             <X className="h-6 w-6" />
@@ -97,7 +97,7 @@ export function ExamPlayer({ test }: { test: Test }) {
         </aside>
       </div>
 
-      <nav className="fixed inset-x-0 bottom-0 z-30 border-t border-line bg-white lg:static lg:border-0 lg:bg-transparent">
+      <nav className="fixed inset-x-0 bottom-0 z-30 border-t border-line bg-card lg:static lg:border-0 lg:bg-transparent">
         <div className="mx-auto flex max-w-6xl items-center justify-between gap-2 px-4 py-3 lg:pr-[324px]">
           <button type="button" disabled={isFirst} onClick={() => dispatch({ type: "PREV" })} className={buttonClass("outline")}>
             <ChevronLeft className="h-4 w-4" />
@@ -122,7 +122,7 @@ export function ExamPlayer({ test }: { test: Test }) {
 
       {paletteOpen && (
         <div className="fixed inset-0 z-40 bg-black/40 lg:hidden" onClick={() => setPaletteOpen(false)}>
-          <div className="absolute inset-x-0 bottom-0 max-h-[70dvh] overflow-y-auto rounded-t-3xl bg-white p-4" onClick={(e) => e.stopPropagation()}>
+          <div className="absolute inset-x-0 bottom-0 max-h-[70dvh] overflow-y-auto rounded-t-3xl bg-card p-4" onClick={(e) => e.stopPropagation()}>
             {palette((i) => {
               jump(i);
               setPaletteOpen(false);

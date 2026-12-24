@@ -17,7 +17,7 @@ export function QuestionCard({
   onToggleFlag: () => void;
 }) {
   return (
-    <div className="rounded-2xl border border-line bg-white p-5">
+    <div className="rounded-2xl border border-line bg-card p-5">
       <div className="mb-3 flex items-center justify-between">
         <span className="text-sm font-bold text-brand">Câu {question.number}</span>
         <button

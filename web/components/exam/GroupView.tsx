@@ -37,7 +37,7 @@ export function GroupView({
         />
       )}
       {group.passage && (
-        <article className="whitespace-pre-line rounded-2xl border border-line bg-white p-5 leading-relaxed">{group.passage}</article>
+        <article className="whitespace-pre-line rounded-2xl border border-line bg-card p-5 leading-relaxed">{group.passage}</article>
       )}
       {group.questions.map((q) => (
         <QuestionCard

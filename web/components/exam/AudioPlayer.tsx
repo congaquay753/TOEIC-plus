@@ -33,7 +33,7 @@ export function AudioPlayer({ src }: { src: string }) {
   }
 
   return (
-    <div className="flex items-center gap-3 rounded-2xl border border-line bg-white p-3">
+    <div className="flex items-center gap-3 rounded-2xl border border-line bg-card p-3">
       <audio
         ref={ref}
         src={src}

@@ -20,7 +20,7 @@ export function HeroBanner({
     <section
       className={cn(
         "relative mb-6 overflow-hidden rounded-3xl border",
-        dark ? "border-brand-dark bg-brand-dark text-white" : "border-line bg-linear-to-r from-brand-soft to-white",
+        dark ? "border-brand-dark bg-brand-dark text-white" : "border-line bg-linear-to-r from-brand-soft to-card",
       )}
     >
       <div className="relative z-10 max-w-xl p-6 lg:p-10">

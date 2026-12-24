@@ -26,7 +26,7 @@ export function QuestionPalette({
 }) {
   const parts = Array.from(new Set(questions.map((q) => q.part.part)));
   return (
-    <div className="rounded-2xl border border-line bg-white p-4">
+    <div className="rounded-2xl border border-line bg-card p-4">
       <p className="mb-3 font-semibold">Danh sách câu hỏi</p>
       {parts.map((p) => (
         <div key={p} className="mb-3">

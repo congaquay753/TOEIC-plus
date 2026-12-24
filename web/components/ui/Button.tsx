@@ -4,7 +4,7 @@ export type ButtonVariant = "primary" | "outline" | "ghost";
 
 const VARIANTS: Record<ButtonVariant, string> = {
   primary: "bg-brand text-white hover:bg-brand-dark disabled:bg-line disabled:text-muted",
-  outline: "border border-line bg-white text-brand hover:bg-brand-soft disabled:text-muted",
+  outline: "border border-line bg-card text-brand hover:bg-brand-soft disabled:text-muted",
   ghost: "text-brand hover:bg-brand-soft",
 };
 

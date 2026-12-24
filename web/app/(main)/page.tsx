@@ -44,7 +44,7 @@ export default function HomePage() {
 
       <Link
         href="/de-thi"
-        className="mb-6 flex items-center gap-4 rounded-2xl border border-line bg-white p-4 transition-colors hover:border-brand"
+        className="mb-6 flex items-center gap-4 rounded-2xl border border-line bg-card p-4 transition-colors hover:border-brand"
       >
         <Image src="/media/mascot.png" alt="" width={72} height={64} className="h-16 w-20 rounded-xl bg-sky-400 object-cover" />
         <div className="flex-1">

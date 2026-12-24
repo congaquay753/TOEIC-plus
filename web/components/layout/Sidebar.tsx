@@ -9,12 +9,12 @@ import { NAV_ITEMS, isActive } from "./navItems";
 export function Sidebar() {
   const pathname = usePathname();
   return (
-    <aside className="fixed inset-y-0 left-0 z-30 hidden w-[280px] flex-col border-r border-line bg-white p-5 lg:flex">
+    <aside className="fixed inset-y-0 left-0 z-30 hidden w-[280px] flex-col border-r border-line bg-card p-5 lg:flex">
       <Logo />
       <div className="mt-6 flex items-center gap-2 rounded-xl border border-line bg-page px-3 py-2.5 text-sm text-muted">
         <Search className="h-4 w-4" />
         <span className="flex-1">Tìm nhanh...</span>
-        <kbd className="rounded-md border border-line bg-white px-1.5 text-xs">⌘K</kbd>
+        <kbd className="rounded-md border border-line bg-card px-1.5 text-xs">⌘K</kbd>
       </div>
       <nav className="mt-6 flex flex-col gap-1">
         {NAV_ITEMS.map(({ href, label, icon: Icon }) => (
