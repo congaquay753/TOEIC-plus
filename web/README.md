@@ -32,6 +32,29 @@ npm run build    # production build
 3. Register it in `RAW_TESTS` in `lib/services/testService.ts`.
 4. Run `npm test`: a test checks that `questionCount` matches the real number of questions.
 
+## Database (Supabase)
+
+The tests also live in a Supabase Postgres database, so the future Rust/Axum backend can serve them. The frontend still reads JSON; the database is a copy built from that JSON.
+
+One-time setup:
+
+1. Install the migration tool: `cargo install sqlx-cli --no-default-features --features rustls,postgres`
+2. Copy `.env.example` (repository root) to `.env` and fill it in:
+   - `DATABASE_URL`: Supabase → **Connect** → Connection String → **Session pooler** (port 5432). Put your DB password in it. If the password contains `@ # / % :`, URL-encode those characters (or reset the password to letters and digits only).
+   - `SUPABASE_URL` and `SUPABASE_ANON_KEY`: Supabase → Project Settings → API Keys. Public; used only to check that the REST API is locked.
+   - `.env` is git-ignored. Never commit it or paste it anywhere.
+
+Then, from `web/`:
+
+```bash
+npm run db:migrate   # create/update tables (backend/migrations); safe to re-run
+npm run db:seed      # wipe and reload all tests from data/tests/*.json; safe to re-run
+```
+
+`db:seed` prints `tests=4 parts=5 question_groups=15 questions=18` for the current data.
+
+Row Level Security is on with no policies, so Supabase's public REST API returns nothing (the answer key is in `questions.correct`). The seed script and the future backend connect as the database owner and are not affected.
+
 ## Status
 
 **Working:** test list and filter, exam (timer with auto-submit, audio, Part tabs, palette, flags, F5-safe autosave), submit, result page, review, retake, responsive layout.
@@ -45,6 +68,7 @@ npm run build    # production build
 - Two tabs on the same exam overwrite each other's saved session (last write wins).
 - The full test, including the answer key, is sent to the browser. Sub-project 2 should serve exams without answers and score on the server.
 - `../sample_test.json` is truncated at question 9; only the 8 valid questions are used.
+- Supabase: tables and seed script ready; the app does not read from the database yet.
 
 ## Next steps
 
