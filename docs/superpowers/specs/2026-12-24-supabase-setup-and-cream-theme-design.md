@@ -84,6 +84,7 @@ alter table tests           enable row level security;
 alter table parts           enable row level security;
 alter table question_groups enable row level security;
 alter table questions       enable row level security;
+alter table _sqlx_migrations enable row level security; -- sqlx's own bookkeeping table, also in public
 ```
 
 **Why the schema looks like this:**
